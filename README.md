@@ -62,7 +62,7 @@ Right now, I’m sharpening my skills through hands-on projects in modern fronte
 I’ve been building across a mix of frontend projects, including:
 
 - **Javascript Frameworks** React in particular
-- **Project Exam 2**
+- **JS Frameworks course assignment**
 - **Portfolio and CMS-related projects**
 - **Responsive websites** using HTML, CSS, JavaScript, and Tailwind
 
